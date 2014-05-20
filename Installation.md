@@ -14,6 +14,7 @@ In a Terminal, run the following:
 1. sudo port select --set python python34
 1. sudo port install py34-lxml
 1. sudo port install py34-pandas
+1. sudo port install py34-six
 1. cd [directory where tacl was unpacked to]
 1. sudo python setup.py install
 1. tacl -h
