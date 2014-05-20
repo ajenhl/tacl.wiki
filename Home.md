@@ -1,1 +1,1 @@
-Welcome to the tacl wiki!
+This wiki is a place for informal notes that are not suitable for inclusion in the documentation.
