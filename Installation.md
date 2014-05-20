@@ -1,8 +1,6 @@
-# Installation Notes
-
 The following notes provide some guidance for installing Python and other packages that tacl depends on.
 
-## Mac OS X
+# Mac OS X
 
 The following instructions were provided by a Mac OS X user.
 
