@@ -1,4 +1,4 @@
-The following notes provide some guidance for installing Python and other packages that tacl depends on.
+The following notes provide some guidance for installing Python and other packages that tacl depends on. Once Python is installed, the best approach is to run `pip install tacl`, which will install tacl and its Python dependencies; where there is some problem with that, hopefully these notes will be useful.
 
 # Mac OS X
 
