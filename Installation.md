@@ -34,4 +34,4 @@ If the last step produces an error that the tacl command was not found, this is 
 
 1. Run `pip install tacl`.
 
-1. tacl can then be run via `python C:\Python34\Scripts\tacl -h` (replacing C:\Pytho34\Scripts with whatever path the `pip install tacl` command output specified for the tacl file).
+1. tacl can then be run via `python C:\Python34\Scripts\tacl -h` (replacing `C:\Python34\Scripts` with whatever path the `pip install tacl` command output specified for the tacl file).
