@@ -28,7 +28,7 @@ If the last step produces an error that the tacl command was not found, this is 
 
 1. Download and install the latest version of Python 3 from http://www.python.org/. If your system is 64-bit, note that the default installer is 32-bit; a 64-bit version is also available from the website with a little digging. During installation, select the "Add python.exe to Path" feature to be installed.
 
-Unfortunately, most of tacl's dependencies (and their dependencies) have non-Python components that are frustratingly difficult to build from source on Windows. Fortunately, sometimes precompiled binaries are made available. Hopefully you can find installers for your version of Python and processor (32-bit or 64-bit) at http://www.lfd.uci.edu/~gohlke/pythonlibs/. Download and install, in order, lxml, NumPy, pandas, and biopython.
+1. Unfortunately, most of tacl's dependencies (and their dependencies) have non-Python components that are frustratingly difficult to build from source on Windows. Fortunately, sometimes precompiled binaries are made available. Hopefully you can find installers for your version of Python and processor (32-bit or 64-bit) at http://www.lfd.uci.edu/~gohlke/pythonlibs/. Download and install, in order, lxml, NumPy, pandas, and biopython.
 
 1. Open a shell window (`cmd`).
 
