@@ -2,7 +2,9 @@ The following notes provide some guidance for installing Python and other packag
 
 # Mac OS X
 
-The following instructions were provided by a Mac OS X user (using 10.9).
+To install Python 3, follow the instructions at http://docs.python-guide.org/en/latest/starting/install/osx/, substituting `brew install python3` for `brew install python`. When this is done, `pip` (or `sudo pip`) can be used to install tacl.
+
+An alternative set of instructions were provided by a Mac OS X user (using 10.9):
 
 1. Download and unpack the tacl code at https://github.com/ajenhl/tacl/archive/master.zip
 1. Install the latest version of MacPorts: https://www.macports.org/install.php
