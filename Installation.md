@@ -32,11 +32,11 @@ If the last step produces an error that the tacl command was not found, this is 
 
 1. Unfortunately, most of tacl's dependencies (and their dependencies) have non-Python components that are frustratingly difficult to build from source on Windows. Fortunately, sometimes precompiled binaries are made available. Hopefully you can find installers for your version of Python and processor (32-bit or 64-bit) at http://www.lfd.uci.edu/~gohlke/pythonlibs/. Download and install, in order, lxml, NumPy, pandas, and biopython.
 
-    The files at the above site include elements indicating which version of Python they are built for, and which architecture (32-bit or 64-bit). "cp34" indicates that a file is for Python 3.4, and win_amd64 that the file is for 64-bit machines.
-
-    After downloading the files, install them using the command pip, which should have been installed along with Python: `pip install <path to file>`.
+    The files at the above site include elements indicating which version of Python they are built for, and which architecture (32-bit or 64-bit). "cp34" indicates that a file is for Python 3.4, for example, and win_amd64 that the file is for 64-bit machines.
 
 1. Open a shell window (`cmd`).
+
+1. After downloading the files in step 2, install them using the command pip, which should have been installed along with Python: `pip install <path to file>`
 
 1. Run `pip install tacl`.
 
