@@ -2,7 +2,7 @@ The following notes provide some guidance for installing Python and other packag
 
 # Mac OS X
 
-To install Python 3, follow the instructions at http://docs.python-guide.org/en/latest/starting/install/osx/, substituting `brew install python3` for `brew install python`. When this is done, `pip` (or `sudo pip`) can be used to install tacl. It may be that, after installing XCode, an additional step is required, namely running `xcode-select --install`.
+To install Python 3, follow the instructions at http://docs.python-guide.org/en/latest/starting/install3/osx/#install3-osx. When this is done, `pip` (or `sudo pip`) can be used to install tacl (`pip install tacl`).
 
 An alternative set of instructions were provided by a Mac OS X user (using 10.9):
 
